@@ -25,6 +25,15 @@ Player de IPTV em que você usa a sua própria lista. Está disponível para cel
 | Samsung | Na TV, abra Apps e procure por ODLE |
 | LG | Na loja de aplicativos da própria TV |
 
+Por trás dos aplicativos há um site e um painel de revenda, também feitos por mim em HTML, CSS e JavaScript, com API em Node.js, Express e Firebase:
+
+<table>
+<tr>
+<td width="50%"><a href="https://odle.odle-x.com.br"><img src="img/odle-site.png" alt="Página inicial do site do ODLE"></a><br><b><a href="https://odle.odle-x.com.br">Site do ODLE</a></b><br><sub>Ativação do aplicativo, envio da lista pelo celular e pagamento por Pix, em vários idiomas</sub></td>
+<td width="50%"><a href="https://revenda.odle-x.com.br"><img src="img/odle-revenda.png" alt="Entrada do painel de revenda do ODLE"></a><br><b><a href="https://revenda.odle-x.com.br">Painel de revenda</a></b><br><sub>Clientes, licenças, sub-revendas e compra de créditos por Pix ou cartão (acesso com conta)</sub></td>
+</tr>
+</table>
+
 ### [FaxinaPC](https://github.com/EldoFarias/FaxinaPc)
 
 <a href="https://github.com/EldoFarias/FaxinaPc"><img align="right" width="380" src="https://raw.githubusercontent.com/EldoFarias/FaxinaPc/main/docs/img/visao.png" alt="Tela do FaxinaPC com a divisão da memória RAM"></a>
