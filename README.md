@@ -64,7 +64,6 @@ Código privado, feito principalmente com Next.js, TypeScript, Supabase e Flutte
 
 - **Educação:** plataformas para várias escolas, com site, painel, alunos, turmas e professores
 - **Financeiro:** clientes, empréstimos, juros e recebimentos, com portal do cliente
-- **Inventário e estoque:** painel web e aplicativo coletor que funciona sem internet
 - **Oficinas:** gestão pela web e pelo celular
 
 ### Jogos para Android
