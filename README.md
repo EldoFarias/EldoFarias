@@ -33,4 +33,4 @@ Feitos em Kotlin e Jetpack Compose, sem engine pronta.
 
 ## Contato
 
-[eldofarias81@outlook.com](mailto:eldofarias81@outlook.com)
+[contato.odle@odle-x.com.br](mailto:contato.odle@odle-x.com.br)
