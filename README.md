@@ -14,7 +14,15 @@ Faço o produto inteiro: o aplicativo, o painel web, o servidor, o banco de dado
 
 ### [ODLE](https://odle.odle-x.com.br)
 
-Player de IPTV em que você usa a sua própria lista. Funciona em celular, TV Box e Android TV, com uma versão leve para aparelhos antigos, e está nas lojas de TVs **Samsung**, **LG** e **Roku**. Também desenvolvo versões para Fire TV e Windows.
+Player de IPTV em que você usa a sua própria lista. Está disponível para celular, TV e computador, com uma versão leve (LITE) para aparelhos antigos.
+
+| Onde | Baixar |
+|---|---|
+| Android e Android TV | Google Play: [PRO](https://play.google.com/store/apps/details?id=com.farias.odlestreaming.pro) · [LITE](https://play.google.com/store/apps/details?id=com.farias.odlestreaming.lite) |
+| Fire TV | Amazon Appstore: [PRO](https://www.amazon.com/gp/product/B0HTZL12NQ) · [LITE](https://www.amazon.com/gp/product/B0HTZXL2QL) |
+| Roku | [Adicionar o canal](https://my.roku.com/account/add/KKQQLG5) |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9MZQQBRW2SHN) |
+| Samsung e LG | Na loja de aplicativos da própria TV |
 
 ### [FaxinaPC](https://github.com/EldoFarias/FaxinaPc)
 
