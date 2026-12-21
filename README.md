@@ -22,7 +22,8 @@ Player de IPTV em que você usa a sua própria lista. Está disponível para cel
 | Fire TV | Amazon Appstore: [PRO](https://www.amazon.com/gp/product/B0HTZL12NQ) · [LITE](https://www.amazon.com/gp/product/B0HTZXL2QL) |
 | Roku | [Adicionar o canal](https://my.roku.com/account/add/KKQQLG5) |
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9MZQQBRW2SHN) |
-| Samsung e LG | Na loja de aplicativos da própria TV |
+| Samsung | Na TV, abra Apps e procure por ODLE |
+| LG | Na loja de aplicativos da própria TV |
 
 ### [FaxinaPC](https://github.com/EldoFarias/FaxinaPc)
 
