@@ -46,6 +46,18 @@ Gratuito, em português e sem instalar. Feito em C# e WPF.
 
 <br clear="both">
 
+### [Integração de contratos: Assine Bem + Conta Azul](https://github.com/EldoFarias/integracao-contratos)
+
+<a href="https://github.com/EldoFarias/integracao-contratos"><img align="right" width="380" src="img/contratos.png" alt="Histórico de contratos do portal, com dados fictícios"></a>
+
+Quando o cliente assina o contrato, o cadastro e o contrato dele aparecem sozinhos no Conta Azul. Um portal web cuida do envio e do acompanhamento.
+
+Feito em Next.js, TypeScript e Supabase.
+
+[Ver como funciona](https://github.com/EldoFarias/integracao-contratos)
+
+<br clear="both">
+
 ### Sistemas SaaS e de gestão
 
 Código privado, feito principalmente com Next.js, TypeScript, Supabase e Flutter.
