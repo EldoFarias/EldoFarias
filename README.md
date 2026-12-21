@@ -1,4 +1,4 @@
-![Eldo Farias: desenvolvedor Full Stack, especialista em Android](img/banner.png)
+![Eldo Farias: desenvolvedor Full Stack, especialista em Android](img/banner-full-stack.png)
 
 Sou desenvolvedor **Full Stack, especialista em Android**. Faço o produto inteiro: o aplicativo, o painel web, o servidor, o banco de dados e a publicação. São 12 anos trabalhando com tecnologia, com formação em Redes de Computadores.
 
