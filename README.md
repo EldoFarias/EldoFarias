@@ -3,12 +3,16 @@
 <p align="center">
 <a href="https://odle.odle-x.com.br">ODLE</a> &nbsp;·&nbsp;
 <a href="https://github.com/EldoFarias/FaxinaPc">FaxinaPC</a> &nbsp;·&nbsp;
+<a href="#sistemas-web-e-saas">Sistemas</a> &nbsp;·&nbsp;
 <a href="#jogos-para-android">Jogos</a> &nbsp;·&nbsp;
+<a href="#projetos-sob-demanda">Sob demanda</a> &nbsp;·&nbsp;
 <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
 <a href="mailto:contato.odle@odle-x.com.br">Contato</a>
 </p>
 
 Faço o produto inteiro: o aplicativo, o painel web, o servidor, o banco de dados e a publicação. São 12 anos trabalhando com tecnologia, com formação em Redes de Computadores.
+
+**Aceito projetos sob demanda:** aplicativos, sistemas web e integrações. [Veja como funciona](#projetos-sob-demanda).
 
 ## Projetos em destaque
 
@@ -46,31 +50,30 @@ Gratuito, em português e sem instalar. Feito em C# e WPF.
 
 <br clear="both">
 
-### [Integração de contratos: Assine Bem + Conta Azul](https://github.com/EldoFarias/integracao-contratos)
+### Sistemas web e SaaS
 
-<a href="https://github.com/EldoFarias/integracao-contratos"><img align="right" width="380" src="img/contratos.png" alt="Histórico de contratos do portal, com dados fictícios"></a>
+Sistemas sob medida, feitos com Next.js, TypeScript, Supabase e Flutter. O código é privado: cada página mostra como funciona, com telas e dados fictícios.
 
-Quando o cliente assina o contrato, o cadastro e o contrato dele aparecem sozinhos no Conta Azul. Um portal web cuida do envio e do acompanhamento.
-
-Feito em Next.js, TypeScript e Supabase.
-
-[Ver como funciona](https://github.com/EldoFarias/integracao-contratos)
-
-<br clear="both">
-
-### Sistemas SaaS e de gestão
-
-Código privado, feito principalmente com Next.js, TypeScript, Supabase e Flutter.
-
-- **Educação:** plataformas para várias escolas, com site, painel, alunos, turmas e professores
-- **Financeiro:** clientes, empréstimos, juros e recebimentos, com portal do cliente
-- **Oficinas:** gestão pela web e pelo celular
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/EldoFarias/integracao-contratos"><img src="img/capa-contratos.svg" alt="Integração de contratos: Assine Bem e Conta Azul"></a><br><b><a href="https://github.com/EldoFarias/integracao-contratos">Integração de contratos</a></b><br><sub>Contrato assinado na Assine Bem vira cliente e contrato no Conta Azul, com portal de acompanhamento</sub></td>
+<td width="50%"><a href="https://github.com/EldoFarias/portal-escolar"><img src="img/capa-escolar.svg" alt="Portal Escolar"></a><br><b><a href="https://github.com/EldoFarias/portal-escolar">Portal Escolar</a></b><br><sub>Matrículas, calendário, pagamentos e área da família, com site próprio para cada escola</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/EldoFarias/gestao-credito"><img src="img/capa-credito.svg" alt="Gestão de crédito"></a><br><b><a href="https://github.com/EldoFarias/gestao-credito">Gestão de crédito</a></b><br><sub>Contratos, parcelas, vencimentos e recebimentos por Pix, com portal do cliente</sub></td>
+<td width="50%"><a href="https://github.com/EldoFarias/oficina-pro"><img src="img/capa-oficina.svg" alt="Oficina Pro"></a><br><b><a href="https://github.com/EldoFarias/oficina-pro">Oficina Pro</a></b><br><sub>Ordens de serviço, agenda, peças e orçamentos, com app para os mecânicos</sub></td>
+</tr>
+</table>
 
 ### Jogos para Android
 
-Feitos em Kotlin e Jetpack Compose, sem engine pronta.
+Os jogos Prisma são feitos em Kotlin e Jetpack Compose, sem engine pronta. O código deles é aberto, com licença MIT.
 
 <table>
+<tr>
+<td width="50%"><a href="https://github.com/EldoFarias/truco-online"><img src="img/truco-f.png" alt="Truco Odle"></a><br><b>Truco Odle</b><br><sub>Truco online com torneios e duplas. Flutter, com servidor em tempo real</sub></td>
+<td width="50%"><a href="https://github.com/EldoFarias/prisma-roll"><img src="img/prisma-roll-f.png" alt="Prisma Roll"></a><br><b>Prisma Roll</b><br><sub>Bola em pista 3D no céu, em OpenGL ES</sub></td>
+</tr>
 <tr>
 <td width="50%"><a href="https://github.com/EldoFarias/prisma-archers"><img src="img/prisma-archers-f.png" alt="Prisma Archers"></a><br><b>Prisma Archers</b><br><sub>Duelo de arqueiros com física de ragdoll</sub></td>
 <td width="50%"><a href="https://github.com/EldoFarias/prisma-tower"><img src="img/prisma-tower-f.png" alt="Prisma Tower"></a><br><b>Prisma Tower</b><br><sub>Torre 3D em OpenGL ES</sub></td>
@@ -156,6 +159,21 @@ Feitos em Kotlin e Jetpack Compose, sem engine pronta.
 </tr>
 </table>
 
+## Projetos sob demanda
+
+Desenvolvo sob encomenda, do levantamento à publicação:
+
+- **Aplicativos Android e Flutter**, publicados na Google Play
+- **Apps para TV:** Android TV, Fire TV, Samsung, LG e Roku
+- **Sistemas web e SaaS**, com painel, login e área do cliente
+- **Integrações entre sistemas**, como assinatura de contratos e ERP
+- **Pagamentos por Pix e cartão** dentro do sistema ou do app
+- **Programas para Windows**
+
+Conte a sua ideia por e-mail e combinamos escopo, prazo e valor.
+
+<a href="mailto:contato.odle@odle-x.com.br?subject=Projeto%20sob%20demanda"><img alt="Falar sobre um projeto" src="https://img.shields.io/badge/Falar%20sobre%20um%20projeto-contato.odle%40odle--x.com.br-F5B800?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=1b2446"></a>
+
 ## Contato
 
-[contato.odle@odle-x.com.br](mailto:contato.odle@odle-x.com.br)
+E-mail: [contato.odle@odle-x.com.br](mailto:contato.odle@odle-x.com.br) &nbsp;·&nbsp; Site: [odle.odle-x.com.br](https://odle.odle-x.com.br)
